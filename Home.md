@@ -3,7 +3,7 @@
 ## Available
 
 * Open and save common raster image formats
-* Flexible layer lay-out (WIP)
+* Flexible layer layout (WIP)
 * Tools:
  * Color brush with customizable shape and size
 * Basic palette management
