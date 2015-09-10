@@ -27,3 +27,4 @@
 * Grid
 * Scripting interface
 * Plug-in repository
+* Mirror Painting
