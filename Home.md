@@ -7,6 +7,7 @@
 * Tools:
  * Color brush with customizable shape and size
 * Basic palette management
+* Undo/Redo
 
 
 ## Planned
@@ -20,7 +21,6 @@
  * Selection tools
  * Copy/Paste
 * Animations
-* Undo/Redo
 * Indexed color management
 * Support for non-square pixels
 * Color cell mode
