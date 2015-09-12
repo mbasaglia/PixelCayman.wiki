@@ -29,3 +29,4 @@
 * Scripting interface
 * Plug-in repository
 * Mirror Painting
+* Background image for references
