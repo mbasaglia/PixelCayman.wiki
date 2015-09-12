@@ -4,9 +4,10 @@
 
 * Open and save common raster image formats
 * Open and save ANSI-colored text files (WIP)
-* Flexible layer layout (WIP)
+* Flexible layer layout
 * Tools:
  * Color brush with customizable shape and size
+ * Eraser
 * Basic palette management
 * Undo/Redo
 
@@ -17,7 +18,6 @@
 * Open and save OpenRaster files
 * Tools:
  * Image brush
- * Eraser
  * Flood fill
  * Selection tools
  * Copy/Paste
