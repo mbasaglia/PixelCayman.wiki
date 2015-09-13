@@ -10,6 +10,7 @@
  * Eraser
 * Basic palette management
 * Undo/Redo
+* Plugins (WIP)
 
 
 ## Planned
