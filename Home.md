@@ -3,7 +3,6 @@
 ## Available
 
 * Open and save common raster image formats
-* Open and save ANSI-colored text files (WIP)
 * Flexible layer layout
 * Tools:
  * Color brush with customizable shape and size
@@ -11,6 +10,7 @@
 * Basic palette management
 * Undo/Redo
 * Plugins (WIP)
+ * Open/Save ANSI-colored text files
 
 
 ## Planned
