@@ -31,3 +31,4 @@
 * Plug-in repository
 * Mirror Painting
 * Background image for references
+* Exif support
