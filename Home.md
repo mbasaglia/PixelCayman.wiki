@@ -18,7 +18,7 @@
 * Import/Export
   * Gimp XCF files
   * OpenRaster files
-  * SVG
+  * SVG Import
 * Tools:
  * Image brush
  * Flood fill
