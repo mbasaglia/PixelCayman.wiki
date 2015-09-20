@@ -2,7 +2,10 @@
 
 ## Available
 
-* Open and save common raster image formats
+* Import/Export
+ * Common raster image formats
+ * ANSI-colored text files (WIP)
+ * SVG (Export-only)
 * Flexible layer layout
 * Tools:
  * Color brush with customizable shape and size
@@ -10,13 +13,12 @@
 * Basic palette management
 * Undo/Redo
 * Plugins (WIP)
- * Open/Save ANSI-colored text files
-
 
 ## Planned
-
-* Open and save Gimp XCF files
-* Open and save OpenRaster files
+* Import/Export
+  * Gimp XCF files
+  * OpenRaster files
+  * SVG
 * Tools:
  * Image brush
  * Flood fill
