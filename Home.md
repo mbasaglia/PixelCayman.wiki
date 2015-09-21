@@ -13,6 +13,8 @@
 * Basic palette management
 * Undo/Redo
 * Plugins (WIP)
+* Integration with other programs (WIP)
+ * Inkscape
 
 ## Planned
 * Import/Export
