@@ -10,6 +10,7 @@
 * Tools:
  * Color brush with customizable shape and size
  * Eraser
+ * Flood fill (WIP)
 * Basic palette management
 * Undo/Redo
 * Plugins (WIP)
@@ -23,7 +24,6 @@
   * SVG Import
 * Tools:
  * Image brush
- * Flood fill
  * Selection tools
  * Copy/Paste
 * Animations
