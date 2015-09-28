@@ -16,6 +16,9 @@
 * Plugins (WIP)
 * Integration with other programs (WIP)
  * Inkscape
+* Multiple translations
+ * English
+ * Italian (WIP)
 
 ## Planned
 * Import/Export
