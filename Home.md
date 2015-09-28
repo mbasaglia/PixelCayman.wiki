@@ -18,7 +18,7 @@
  * Inkscape
 * Multiple translations
  * English
- * Italian (WIP)
+ * Italian
 
 ## Planned
 * Import/Export
