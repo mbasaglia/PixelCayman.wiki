@@ -6,6 +6,7 @@ Features that are already working bu are unfinished
 ### Next release (0.2)
 Major features that should be finished before the next release
 * Indexed colors
+* Resizing images
 
 ### Next few releases (0.3, 0.4)
 Major features to be implemented soon enough
